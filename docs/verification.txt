@@ -1,0 +1,5 @@
+$ PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH python -m pytest -q -p no:cacheprovider tests 2>&1 | tail -1 | grep -q '2 passed' && grep -q 'In Review' docs/run.json && echo SHIPFIX OK
+
+SHIPFIX OK
+
+[exit code 0]

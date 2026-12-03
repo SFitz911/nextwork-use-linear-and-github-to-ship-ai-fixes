@@ -1,0 +1,4 @@
+[
+ {"id": "APP-1", "title": "slugify keeps punctuation and double hyphens", "function": "slugify", "file": "textutil.py", "test": "test_slugify"},
+ {"id": "APP-2", "title": "word_count counts empty strings between spaces", "function": "word_count", "file": "textutil.py", "test": "test_word_count"}
+]
